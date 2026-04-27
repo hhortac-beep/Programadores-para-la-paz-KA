@@ -1,0 +1,8 @@
+Algoritmo de mínimo 6 pasos que explique cómo compartir información confiable en internet.
+Respuesta:
+1. Buscar la información enfuentes confiables. 
+2. Verificar el autor y la fecha de publicación.
+3. Comparar la información con otras fuentes.
+4. Analizar si el contenido es objetivo o tiene sesgos.
+5. Confirmar que la información sea verdadera.
+6. Compartir la información de manera responsable.
